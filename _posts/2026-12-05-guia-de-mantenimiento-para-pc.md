@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Guía de Mantenimiento para PC"
-date: 2026-12-04
+date: 2026-12-05
 categories: Blog
 image: /assets/img/blog/guia-de-mantenimiento-para-pc.png
 ---
